@@ -1,0 +1,21 @@
+name: stream_sphere_player
+description: A custom cross-platform Flutter video player plugin (private git).
+version: 0.0.1
+homepage: https://github.com/yourusername/stream_sphere_player
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.7.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: your.org.stream_sphere_player
+        pluginClass: StreamSpherePlayerPlugin
+      ios:
+        pluginClass: StreamSpherePlayerPlugin
